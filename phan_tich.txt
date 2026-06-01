@@ -1,0 +1,8 @@
+UserDetailsService dùng để lấy thông tin người dùng từ database như username,
+password và roles để Spring Security xác thực và phân quyền
+PasswordEncoder dùng để mã hóa và kiểm tra mật khẩu khi đăng nhập
+Việc lưu mật khẩu plain text hoặc dùng NoOpPasswordEncoder rất nguy hiểm
+vì nếu database bị rò rỉ, hacker có thể đọc trực tiếp mật khẩu người dùng
+BCryptPasswordEncoder được khuyến nghị vì hỗ trợ hash mạnh,
+tự sinh salt và giúp chống brute force attack hiệu quả
+
